@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pratiksha Shekhawat | Perfect Film Studio</title>
+    <meta name="description" content="Cinematic portfolio of Pratiksha Shekhawat, independent filmmaker specializing in sci-fi documentaries, moody narratives, and brand storytelling.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;600;800;900&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor-dot" id="cursor-dot"></div>
+    <div class="custom-cursor-circle" id="cursor-circle"></div>
+
+    <!-- Film Grain Overlay -->
+    <div class="grain-container">
+        <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" class="grain-svg">
+            <filter id="noiseFilter">
+                <feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="3" stitchTiles="stitch" />
+                <feColorMatrix type="matrix" values="0 0 0 0 0   0 0 0 0 0   0 0 0 0 0  0 0 0 0.06 0" />
+            </filter>
+            <rect width="100%" height="100%" filter="url(#noiseFilter)" />
+        </svg>
+    </div>
+
+    <!-- Header / Navigation -->
+    <header class="nav-header">
+        <div class="nav-content">
+            <a href="#home" class="nav-logo" id="logo">
+                <span class="logo-accent">P</span>RATIKSHA <span class="logo-accent">S</span>HEKHAWAT
+                <span class="logo-sub">PERFECT FILM STUDIO</span>
+            </a>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <nav class="nav-links" id="nav-links">
+                <a href="#home" class="nav-link active" data-section="home">HOME</a>
+                <a href="#works" class="nav-link" data-section="works">WORKS</a>
+                <a href="#about" class="nav-link" data-section="about">ABOUT</a>
+                <a href="#contact" class="nav-link" data-section="contact">CONTACT</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section id="home" class="section hero-section active">
+            <div class="video-bg-container">
+                <!-- Fallback Image if video fails to load -->
+                <div class="video-fallback" style="background-image: url('still_brand.png');"></div>
+                <video class="video-bg" autoplay loop muted playsinline id="hero-video">
+                    <source src="https://player.vimeo.com/external/371433846.sd.mp4?s=236da2f3c054f4d8d85f6777196608f7fc4e2e6c&profile_id=165&oauth2_token_id=57447761" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <div class="video-overlay"></div>
+            </div>
+
+            <div class="hero-content">
+                <div class="reveal-wrapper">
+                    <span class="hero-subtitle scroll-reveal">PRATIKSHA SHEKHAWAT // CINEMATOGRAPHY & DIRECTION</span>
+                </div>
+                <div class="reveal-wrapper">
+                    <h1 class="hero-title scroll-reveal">FRAMING STORIES IN THE SHADOWS OF TOMORROW.</h1>
+                </div>
+                <p class="hero-desc scroll-reveal">Independent filmmaker crafting immersive sci-fi documentaries, atmospheric narrative shorts, and premium brand storytelling.</p>
+                <div class="hero-actions scroll-reveal">
+                    <button class="btn btn-primary" id="play-reel-btn">
+                        <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M8 5v14l11-7z"/>
+                        </svg>
+                        PLAY REEL
+                    </button>
+                    <a href="#works" class="btn btn-secondary" id="explore-works-btn">EXPLORE WORKS</a>
+                </div>
+            </div>
+            
+            <div class="scroll-indicator">
+                <span class="scroll-text">SCROLL</span>
+                <span class="scroll-line"></span>
+            </div>
+        </section>
+
+        <!-- Works Section -->
+        <section id="works" class="section works-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">// SELECTED PROJECTS</span>
+                    <h2 class="section-title">THE WORKS</h2>
+                </div>
+                
+                <div class="works-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card" data-project="scifi">
+                        <div class="project-img-wrapper">
+                            <img src="still_scifi.png" alt="Echoes of Mars Film Still" class="project-img">
+                            <div class="project-overlay"></div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-tag-small">SCI-FI DOCUMENTARY</span>
+                            <h3 class="project-card-title">ECHOES OF MARS</h3>
+                            <p class="project-card-desc">An immersive journey into the red desert, exploring the psychological toll of humanity's next giant leap.</p>
+                            <span class="project-action">VIEW CASE STUDY <span class="arrow">→</span></span>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card" data-project="narrative">
+                        <div class="project-img-wrapper">
+                            <img src="still_narrative.png" alt="Neon Whisper Film Still" class="project-img">
+                            <div class="project-overlay"></div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-tag-small">NARRATIVE SHORT</span>
+                            <h3 class="project-card-title">NEON WHISPER</h3>
+                            <p class="project-card-desc">Under the flickering lights of a rain-slicked metropolis, a fugitive searches for a forgotten memory.</p>
+                            <span class="project-action">VIEW CASE STUDY <span class="arrow">→</span></span>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card" data-project="brand">
+                        <div class="project-img-wrapper">
+                            <img src="still_brand.png" alt="Silent Speed Commercial Still" class="project-img">
+                            <div class="project-overlay"></div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-tag-small">BRAND STORYTELLING</span>
+                            <h3 class="project-card-title">SILENT SPEED</h3>
+                            <p class="project-card-desc">A poetic exploration of motion and stillness, capturing the electric soul of next-generation performance.</p>
+                            <span class="project-action">VIEW CASE STUDY <span class="arrow">→</span></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section about-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">// THE DIRECTOR</span>
+                    <h2 class="section-title">DIRECTOR'S NOTE</h2>
+                </div>
+
+                <div class="about-grid">
+                    <!-- Left: Artistic SVG Composition representing headshot/mood -->
+                    <div class="about-visual scroll-reveal">
+                        <div class="artistic-portrait">
+                            <svg viewBox="0 0 400 500" class="portrait-svg" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <linearGradient id="glowGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#FF5E00" stop-opacity="0.8"/>
+                                        <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+                                    </linearGradient>
+                                    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                                        <stop offset="0%" stop-color="#FF5E00" stop-opacity="0.3"/>
+                                        <stop offset="100%" stop-color="#FF5E00" stop-opacity="0"/>
+                                    </linearGradient>
+                                </defs>
+                                <!-- Camera grid & lens silhouette background -->
+                                <rect width="100%" height="100%" fill="#0c0c0e" />
+                                <circle cx="200" cy="200" r="140" stroke="url(#lineGrad)" stroke-width="1" fill="none" />
+                                <circle cx="200" cy="200" r="110" stroke="#FF5E00" stroke-width="0.5" stroke-dasharray="5 5" fill="none" opacity="0.4"/>
+                                <circle cx="200" cy="200" r="80" stroke="url(#lineGrad)" stroke-width="2" fill="none" />
+                                
+                                <!-- Reticle crosshairs -->
+                                <line x1="200" y1="20" x2="200" y2="380" stroke="#FF5E00" stroke-width="0.5" stroke-dasharray="3 9" opacity="0.3"/>
+                                <line x1="20" y1="200" x2="380" y2="200" stroke="#FF5E00" stroke-width="0.5" stroke-dasharray="3 9" opacity="0.3"/>
+                                
+                                <!-- Silhouette of female director with cinema camera -->
+                                <path d="M200 130 C170 130, 160 170, 165 210 C155 215, 140 220, 120 220 C100 220, 95 240, 95 270 L95 500 L305 500 L305 310 C305 270, 290 250, 270 250 C265 250, 255 240, 255 220 C260 170, 245 130, 215 130 C210 130, 205 130, 200 130 Z" fill="#030304" />
+                                <path d="M200 135 C175 135, 168 172, 172 210 C185 210, 215 210, 228 210 C232 172, 225 135, 200 135 Z" fill="#08080a" />
+                                
+                                <!-- Neon glowing highlight on edge of head/camera -->
+                                <path d="M165 210 C170 170, 180 130, 200 130" stroke="#FF5E00" stroke-width="3" fill="none" opacity="0.8" filter="blur(1px)"/>
+                                <path d="M242 225 L280 210 L280 260 L242 245 Z" fill="#040405" stroke="#FF5E00" stroke-width="0.5" opacity="0.5"/>
+                                
+                                <!-- Camera rig overlay in front of face -->
+                                <rect x="90" y="240" width="60" height="40" rx="3" fill="#08080a" stroke="#FF5E00" stroke-width="1" opacity="0.7"/>
+                                <circle cx="120" cy="260" r="12" fill="none" stroke="#FF5E00" stroke-width="1" opacity="0.8"/>
+                                <circle cx="120" cy="260" r="4" fill="#FF5E00" />
+                                
+                                <!-- Red recording light -->
+                                <circle cx="102" cy="250" r="3" fill="#FF5E00" class="pulse-red" />
+                                
+                                <!-- Framing corners -->
+                                <path d="M30 40 L30 30 L40 30" stroke="#FF5E00" stroke-width="2" fill="none" />
+                                <path d="M370 40 L370 30 L360 30" stroke="#FF5E00" stroke-width="2" fill="none" />
+                                <path d="M30 460 L30 470 L40 470" stroke="#FF5E00" stroke-width="2" fill="none" />
+                                <path d="M370 460 L370 470 L360 470" stroke="#FF5E00" stroke-width="2" fill="none" />
+                                
+                                <text x="50" y="60" fill="#FF5E00" font-family="'Outfit', sans-serif" font-size="12" letter-spacing="2" opacity="0.8">REC</text>
+                                <text x="310" y="60" fill="#ffffff" font-family="'Outfit', sans-serif" font-size="12" letter-spacing="1" opacity="0.8">24 FPS</text>
+                                <text x="50" y="450" fill="#ffffff" font-family="'Outfit', sans-serif" font-size="10" opacity="0.4">ISO 800</text>
+                                <text x="310" y="450" fill="#ffffff" font-family="'Outfit', sans-serif" font-size="10" opacity="0.4">5600K</text>
+                            </svg>
+                            <div class="portrait-caption">PRATIKSHA SHEKHAWAT // BEHIND THE LENS</div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Biography & Laurels -->
+                    <div class="about-text scroll-reveal">
+                        <h3 class="about-headline">"FILM IS A LANGUAGE SPOKEN IN LIGHT AND SILENCE."</h3>
+                        <p class="about-paragraph">
+                            Pratiksha Shekhawat is an independent filmmaker and cinematographer whose work exists in the space between human intimacy and speculative realism. Known for atmospheric world-building, heavy shadow-play, and highly stylized color palettes, she treats every frame as an independent painting.
+                        </p>
+                        <p class="about-paragraph">
+                            From documenting the isolated researchers of remote science projects to staging tense, neon-lit narrative sequences, she focuses on characters navigating worlds larger than themselves. Her commercial storytelling blends this cinematic grandeur with intimate human truths for premium international brands.
+                        </p>
+
+                        <!-- Festival Laurels Grid -->
+                        <div class="laurels-section">
+                            <h4 class="laurels-title">FESTIVAL RECOGNITIONS</h4>
+                            <div class="laurels-grid">
+                                <!-- Laurel 1 -->
+                                <div class="laurel-item">
+                                    <svg viewBox="0 0 100 80" class="laurel-svg">
+                                        <path d="M 30,10 C 20,25 20,55 35,70 C 15,60 10,35 25,15 Z" fill="none" stroke="#FF5E00" stroke-width="2.5" />
+                                        <path d="M 70,10 C 80,25 80,55 65,70 C 85,60 90,35 75,15 Z" fill="none" stroke="#FF5E00" stroke-width="2.5" />
+                                        <text x="50" y="32" class="laurel-text-bold">SUNDANCE</text>
+                                        <text x="50" y="45" class="laurel-text-sub">OFFICIAL SELECTION</text>
+                                        <text x="50" y="58" class="laurel-text-year">2025</text>
+                                    </svg>
+                                </div>
+                                <!-- Laurel 2 -->
+                                <div class="laurel-item">
+                                    <svg viewBox="0 0 100 80" class="laurel-svg">
+                                        <path d="M 30,10 C 20,25 20,55 35,70 C 15,60 10,35 25,15 Z" fill="none" stroke="#FF5E00" stroke-width="2.5" />
+                                        <path d="M 70,10 C 80,25 80,55 65,70 C 85,60 90,35 75,15 Z" fill="none" stroke="#FF5E00" stroke-width="2.5" />
+                                        <text x="50" y="32" class="laurel-text-bold">CANNES</text>
+                                        <text x="50" y="45" class="laurel-text-sub">BEST INDIE SHORT</text>
+                                        <text x="50" y="58" class="laurel-text-year">2024</text>
+                                    </svg>
+                                </div>
+                                <!-- Laurel 3 -->
+                                <div class="laurel-item">
+                                    <svg viewBox="0 0 100 80" class="laurel-svg">
+                                        <path d="M 30,10 C 20,25 20,55 35,70 C 15,60 10,35 25,15 Z" fill="none" stroke="#FF5E00" stroke-width="2.5" />
+                                        <path d="M 70,10 C 80,25 80,55 65,70 C 85,60 90,35 75,15 Z" fill="none" stroke="#FF5E00" stroke-width="2.5" />
+                                        <text x="50" y="32" class="laurel-text-bold">TIFF</text>
+                                        <text x="50" y="45" class="laurel-text-sub">PANORAMA VIEW</text>
+                                        <text x="50" y="58" class="laurel-text-year">2024</text>
+                                    </svg>
+                                </div>
+                                <!-- Laurel 4 -->
+                                <div class="laurel-item">
+                                    <svg viewBox="0 0 100 80" class="laurel-svg">
+                                        <path d="M 30,10 C 20,25 20,55 35,70 C 15,60 10,35 25,15 Z" fill="none" stroke="#FF5E00" stroke-width="2.5" />
+                                        <path d="M 70,10 C 80,25 80,55 65,70 C 85,60 90,35 75,15 Z" fill="none" stroke="#FF5E00" stroke-width="2.5" />
+                                        <text x="50" y="32" class="laurel-text-bold">SXSW</text>
+                                        <text x="50" y="45" class="laurel-text-sub">AUDIENCE AWARD</text>
+                                        <text x="50" y="58" class="laurel-text-year">2023</text>
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">// REPRESENTATION & BOOKING</span>
+                    <h2 class="section-title">COLLABORATE</h2>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Left: Agency & Direct details -->
+                    <div class="contact-details scroll-reveal">
+                        <h3 class="contact-headline">LET'S BUILD A WORLD TOGETHER.</h3>
+                        <p class="contact-intro">Whether you have a high-concept feature script, a brand commercial in need of styling, or want to discuss artistic representation, reach out through the agency or drop a direct line.</p>
+                        
+                        <div class="info-blocks">
+                            <div class="info-block">
+                                <span class="info-label">REPRESENTATION</span>
+                                <p class="info-val">Lux Artists (UK/EU) // info@luxartists.com</p>
+                                <p class="info-val">Independent Artists Group (US) // representation@iag.com</p>
+                            </div>
+                            <div class="info-block">
+                                <span class="info-label">DIRECT INQUIRIES</span>
+                                <p class="info-val">studio@perfectfilmstudio.com</p>
+                            </div>
+                            <div class="info-block">
+                                <span class="info-label">NETWORKS</span>
+                                <div class="social-links-grid">
+                                    <a href="https://imdb.com" target="_blank" class="social-link-item">
+                                        <svg viewBox="0 0 24 24" class="social-icon"><path fill="currentColor" d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2m-8.77 12.86h-1.6V8.14h1.6zM15 15.86h-1.6V12h-1.6v3.86h-1.6V8.14h1.6V10.3h1.6V8.14H15z" /></svg>
+                                        IMDb ↗
+                                    </a>
+                                    <a href="https://vimeo.com" target="_blank" class="social-link-item">
+                                        <svg viewBox="0 0 24 24" class="social-icon"><path fill="currentColor" d="M22.396 7.42c-.08 1.93-1.43 4.58-4.04 7.93-2.7 3.48-5 5.22-6.88 5.22-1.17 0-2.16-1.08-2.98-3.23-.55-2.02-1.1-4.04-1.66-6.05-.62-2.22-1.3-3.32-2.01-3.32-.16 0-.71.34-1.67 1.01l-.98-1.28c1-.88 2-1.74 3.01-2.58 1.4-1.17 2.45-1.8 3.16-1.88 1.67-.16 2.7.94 3.1 3.32.44 2.61.74 4.22.9 4.82.52 2.22.99 3.32 1.41 3.32.32 0 .89-.52 1.71-1.57.81-1.04 1.25-1.83 1.3-2.38.12-.99-.81-1.49-2.8-1.49.95-3.09 2.76-4.59 5.43-4.51 1.97.06 2.91 1.31 2.8 3.78z" /></svg>
+                                        VIMEO ↗
+                                    </a>
+                                    <a href="https://instagram.com" target="_blank" class="social-link-item">
+                                        <svg viewBox="0 0 24 24" class="social-icon"><path fill="currentColor" d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8A3.6 3.6 0 0 0 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6A3.6 3.6 0 0 0 16.4 4zm4.4 3a5 5 0 0 1 5 5a5 5 0 0 1-5 5a5 5 0 0 1-5-5a5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3a3 3 0 0 0 3 3a3 3 0 0 0 3-3a3 3 0 0 0-3-3m5-2.5a1.25 1.25 0 1 1 0 2.5a1.25 1.25 0 0 1 0-2.5z" /></svg>
+                                        INSTAGRAM ↗
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Clean modern form -->
+                    <div class="contact-form-container scroll-reveal">
+                        <form id="contact-form" class="cinematic-form" autocomplete="off">
+                            <div class="form-group">
+                                <input type="text" id="form-name" required placeholder=" ">
+                                <label for="form-name">YOUR NAME</label>
+                                <span class="line-effect"></span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <input type="email" id="form-email" required placeholder=" ">
+                                <label for="form-email">YOUR EMAIL</label>
+                                <span class="line-effect"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <select id="form-project-type" required>
+                                    <option value="" disabled selected hidden></option>
+                                    <option value="sci-fi-doc">SCI-FI DOCUMENTARY</option>
+                                    <option value="narrative-short">NARRATIVE SHORT</option>
+                                    <option value="brand-story">BRAND STORYTELLING</option>
+                                    <option value="other">OTHER COLLABORATION</option>
+                                </select>
+                                <label for="form-project-type" class="select-label">PROJECT NATURE</label>
+                                <span class="line-effect"></span>
+                            </div>
+
+                            <div class="form-group message-group">
+                                <textarea id="form-message" rows="4" required placeholder=" "></textarea>
+                                <label for="form-message">PROJECT BRIEF / MESSAGE</label>
+                                <span class="line-effect"></span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-submit" id="form-submit-btn">
+                                SEND MESSAGE
+                                <svg class="btn-icon-right" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+                                </svg>
+                            </button>
+                            <div class="form-status" id="form-status"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-content">
+            <span class="footer-copy">© 2026 PERFECT FILM STUDIO. ALL RIGHTS RESERVED.</span>
+            <span class="footer-design">AESTHETICS BY ANTIGRAVITY</span>
+        </div>
+    </footer>
+
+    <!-- Full-Screen Case Study Overlay (Detail View) -->
+    <div class="case-study-overlay" id="case-study-overlay">
+        <!-- Close button -->
+        <button class="overlay-close-btn" id="overlay-close-btn" aria-label="Close Case Study">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+        </button>
+
+        <div class="overlay-scroll-container">
+            <div class="overlay-content">
+                
+                <!-- Project Large Video Container -->
+                <div class="overlay-video-section">
+                    <div class="player-aspect-ratio">
+                        <!-- Custom CSS video player frame -->
+                        <div class="video-player-container" id="case-player-container">
+                            <div class="video-overlay-play" id="case-video-play-overlay">
+                                <div class="play-ring-button">
+                                    <svg viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M8 5v14l11-7z"/>
+                                    </svg>
+                                </div>
+                                <span class="play-overlay-text">PLAY PREVIEW</span>
+                            </div>
+                            <video id="case-study-video" loop muted playsinline class="case-video-element">
+                                <source src="" type="video/mp4">
+                            </video>
+                            
+                            <!-- Video Controls bar (Styled Customly) -->
+                            <div class="video-controls">
+                                <button class="control-btn" id="play-pause-btn">
+                                    <svg viewBox="0 0 24 24" fill="currentColor" class="icon-play"><path d="M8 5v14l11-7z"/></svg>
+                                    <svg viewBox="0 0 24 24" fill="currentColor" class="icon-pause" style="display:none;"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+                                </button>
+                                <div class="progress-bar-container">
+                                    <div class="progress-bar-fill" id="video-progress"></div>
+                                </div>
+                                <button class="control-btn" id="mute-btn">
+                                    <svg viewBox="0 0 24 24" fill="currentColor" class="icon-unmute"><path d="M16.5 12c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77zM3 9v6h4l5 5V4L7 9H3z"/></svg>
+                                    <svg viewBox="0 0 24 24" fill="currentColor" class="icon-mute" style="display:none;"><path d="M16.5 12c0-1.77-1.02-3.29-2.5-4.03v2.21l2.45 2.45c.03-.21.05-.42.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51C20.63 14.91 21 13.5 21 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71zM4.27 3L3 4.27 7.73 9H3v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.18v2.06c1.38-.31 2.63-.95 3.69-1.81L19.73 21 21 19.73l-9-9L4.27 3zM12 4L9.91 6.09 12 8.18V4z"/></svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Text metadata -->
+                <div class="overlay-details-grid">
+                    <div class="overlay-description">
+                        <span class="overlay-tag" id="case-tag">CATEGORY</span>
+                        <h2 class="overlay-title" id="case-title">PROJECT TITLE</h2>
+                        <p class="overlay-synopsis" id="case-synopsis">Full detailed logline and cinematic synopsis goes here. It provides deeper insight into the creative intent and narrative drive behind this project.</p>
+                        
+                        <div class="director-statement-box">
+                            <h4 class="statement-title">DIRECTOR'S PERSPECTIVE</h4>
+                            <p class="statement-text" id="case-perspective">A paragraph containing Pratiksha's notes on directing, shooting environment, lensing choices, and how the mood was established on set.</p>
+                        </div>
+                    </div>
+
+                    <!-- Credits column -->
+                    <div class="overlay-credits">
+                        <h3 class="credits-header">PRODUCTION CREDITS</h3>
+                        <ul class="credits-list" id="case-credits">
+                            <!-- Dynamically loaded -->
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Behind the Scenes Gallery -->
+                <div class="overlay-bts-section">
+                    <h3 class="bts-header">BEHIND THE SCENES</h3>
+                    <div class="bts-gallery" id="case-bts-gallery">
+                        <!-- Dynamically populated crop panels with lens reticles -->
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="app.js"></script>
+</body>
+</html>

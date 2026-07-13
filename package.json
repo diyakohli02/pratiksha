@@ -1,0 +1,28 @@
+{
+  "name": "perfect-film-studio",
+  "version": "1.0.0",
+  "description": "Cinematic Portfolio Website and Express Backend for Pratiksha Shekhawat / Perfect Film Studio",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "portfolio",
+    "cinematography",
+    "filmmaker",
+    "express",
+    "node"
+  ],
+  "author": "Antigravity",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "localtunnel": "^2.0.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
